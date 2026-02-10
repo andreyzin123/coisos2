@@ -1,0 +1,49 @@
+body{font-family: 'Courier New', Courier, monospace;
+     background-color: rgb(188, 221, 166);}
+.nome { background-color: rgb(23, 179, 31);
+text-align: center;
+margin-left: 400px;
+margin-right: 400px;
+ border-radius: 10px;
+}
+
+.nome h1{text-align: center;}
+
+.coiso {
+background-color: rgb(50, 97, 29);
+text-align: center;
+margin-left: 400px;
+margin-right: 400px;
+border-radius: 10px;
+
+}
+
+.descrição {
+    margin: 10px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    margin-left: 40px;
+    margin-right: 40px;
+    background-color: rgb(104, 102, 207);
+}
+
+.hobbies {
+    margin: 10px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    margin-left: 40px;
+    margin-right: 40px;
+    background-color: rgb(104, 102, 207);
+}
+
+.fotinha { 
+    
+    background-color: yellow;
+margin-left: 350px;
+margin-right: 350px;
+border-radius: 50%;
+}
+
+img {margin: 5px;
+    border-radius: 50%;}
+
